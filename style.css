@@ -1,0 +1,50 @@
+body {
+  background: linear-gradient(135deg, #dbeafe, #f8fafc);
+  font-family: "Segoe UI", Roboto, sans-serif;
+  color: #333;
+}
+
+/* Cột trái */
+.left-panel {
+  background: linear-gradient(160deg, #0078d7, #0096ff);
+  min-height: 100%;
+}
+
+/* Tiêu đề từng phần */
+.section-title {
+  border-left: 5px solid #0078d7;
+  padding-left: 10px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #0078d7;
+}
+
+/* Avatar trống nếu không có hình */
+.avatar-placeholder {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  margin: 0 auto;
+}
+
+/* Hover kỹ năng (cột trái) */
+.left-panel li {
+  padding: 5px 0;
+  transition: 0.3s;
+}
+
+.left-panel li:hover {
+  color: #ffda79;
+  transform: translateX(4px);
+}
+
+/* Animation nhẹ */
+.container {
+  animation: fadeIn 0.9s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
